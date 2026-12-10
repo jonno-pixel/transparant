@@ -1,0 +1,122 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+        7D1000000000000000000001 = {isa = PBXBuildFile; fileRef = 7D2000000000000000000001; };
+        7D1000000000000000000002 = {isa = PBXBuildFile; fileRef = 7D2000000000000000000002; };
+        7D1000000000000000000003 = {isa = PBXBuildFile; fileRef = 7D2000000000000000000003; };
+        7D1000000000000000000004 = {isa = PBXBuildFile; fileRef = 7D2000000000000000000004; };
+        7D1000000000000000000005 = {isa = PBXBuildFile; fileRef = 7D2000000000000000000005; };
+        7D1000000000000000000006 = {isa = PBXBuildFile; fileRef = 7D200000000000000000000A; };
+
+        7D2000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = Turnline.mm; sourceTree = "<group>"; };
+        7D2000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = LocalLibrary.mm; sourceTree = "<group>"; };
+        7D2000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Conversation.cpp; sourceTree = "<group>"; };
+        7D2000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        7D2000000000000000000005 = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+        7D2000000000000000000006 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        7D2000000000000000000007 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LocalLibrary.h; sourceTree = "<group>"; };
+        7D2000000000000000000008 = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Conversation.hpp; sourceTree = "<group>"; };
+        7D2000000000000000000009 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Turnline.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        7D200000000000000000000A = {isa = PBXFileReference; lastKnownFileType = text; path = "Licenses/llama.cpp.txt"; sourceTree = SOURCE_ROOT; };
+        7D200000000000000000000B = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = SOURCE_ROOT; };
+
+        7D3000000000000000000001 = {
+            isa = PBXGroup;
+            children = (7D3000000000000000000002, 7D3000000000000000000003, 7D200000000000000000000A,
+                        7D200000000000000000000B, 7D3000000000000000000004,);
+            sourceTree = "<group>";
+        };
+        7D3000000000000000000002 = {
+            isa = PBXGroup;
+            children = (7D2000000000000000000001, 7D2000000000000000000002, 7D2000000000000000000007,
+                        7D2000000000000000000004, 7D2000000000000000000005, 7D2000000000000000000006,);
+            path = iPhone;
+            sourceTree = "<group>";
+        };
+        7D3000000000000000000003 = {
+            isa = PBXGroup;
+            children = (7D2000000000000000000003, 7D2000000000000000000008,);
+            path = Runtime;
+            sourceTree = "<group>";
+        };
+        7D3000000000000000000004 = {
+            isa = PBXGroup;
+            children = (7D2000000000000000000009,);
+            name = Products;
+            sourceTree = "<group>";
+        };
+
+        7D4000000000000000000001 = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (7D1000000000000000000001, 7D1000000000000000000002, 7D1000000000000000000003,);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        7D4000000000000000000002 = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        7D4000000000000000000003 = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (7D1000000000000000000004, 7D1000000000000000000005, 7D1000000000000000000006,);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+
+        7D5000000000000000000001 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = 7D6000000000000000000002;
+            buildPhases = (7D4000000000000000000001, 7D4000000000000000000002, 7D4000000000000000000003,);
+            buildRules = ();
+            dependencies = ();
+            name = Turnline;
+            productName = Turnline;
+            productReference = 7D2000000000000000000009;
+            productType = "com.apple.product-type.application";
+        };
+        7D5000000000000000000002 = {
+            isa = PBXProject;
+            attributes = { LastUpgradeCheck = 2620; };
+            buildConfigurationList = 7D6000000000000000000001;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (en, Base,);
+            mainGroup = 7D3000000000000000000001;
+            productRefGroup = 7D3000000000000000000004;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (7D5000000000000000000001,);
+        };
+
+        7D6000000000000000000001 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (7D7000000000000000000001,);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        7D6000000000000000000002 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (7D7000000000000000000002,);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        7D7000000000000000000001 = {
+            isa = XCBuildConfiguration;
+            buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.4; };
+            name = Release;
+        };
+        7D7000000000000000000002 = {
+            isa = XCBuildConfiguration;
+            baseConfigurationReference = 7D200000000000000000000B;
+            buildSettings = { CODE_SIGN_STYLE = Automatic; PRODUCT_BUNDLE_IDENTIFIER = app.turnline.chat; CURRENT_PROJECT_VERSION = 1; };
+            name = Release;
+        };
+    };
+    rootObject = 7D5000000000000000000002;
+}
